@@ -1,0 +1,7 @@
+
+# Archivos generados por Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
